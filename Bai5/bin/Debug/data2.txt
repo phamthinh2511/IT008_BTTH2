@@ -1,0 +1,76 @@
+15
+1
+111 Su Van Hanh, Quan 10
+18000000000
+90
+2015
+5
+2
+Chung cu Sunrise City, Quan 7
+4500000000
+102
+15
+0
+Dat nen Cu Chi
+800000000
+120
+1
+222 Ly Thuong Kiet, Quan Tan Binh
+9500000000
+70
+2010
+3
+2
+Chung cu Masteri Thao Dien, Quan 2
+6000000000
+95
+25
+0
+Dat Long An, giap Binh Chanh
+1100000000
+150
+1
+333 Hoang Dieu, Quan 4
+7200000000
+55
+2018
+4
+2
+Chung cu The Gold View, Quan 4
+3800000000
+80
+19
+0
+Dat vuon Can Gio
+2000000000
+1000
+1
+444 Le Van Sy, Quan Phu Nhuan
+14000000000
+85
+2017
+5
+2
+Chung cu Novaland, Quan Phu Nhuan
+5100000000
+78
+14
+0
+Dat Go Vap, gan san bay
+6000000000
+90
+1
+555 Ba Thang Hai, Quan 10
+22000000000
+100
+2021
+6
+2
+Chung cu Richstar, Quan Tan Phu
+3100000000
+65
+10
+0
+Dat mat tien Binh Tan
+4500000000
+130
